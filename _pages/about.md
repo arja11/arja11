@@ -28,5 +28,4 @@ I am a fourth year undergraduate student of Politics, Philosophy, and Economics 
 
 I am interested in everything politics, philosophy, economics, and have worked on projects in political economy, specifically elections. 
 
-I like to read, write, and loiter. I also enjoy exploring new foods and rifle shooting. 
-
+Outside of that, I like to read, write, and loiter. I also enjoy exploring new foods and rifle shooting. 

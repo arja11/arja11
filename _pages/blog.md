@@ -1,12 +1,10 @@
 ---
 layout: page
-permalink: /blog/
-title: substack
+permalink: /writing/
+title: writing
 nav: true
 nav_order: 6
 ---
+- [blog](https://substack.com/@arjaaa11)
+- [poetry](https://www.instagram.com/the_splatter_of_ink/)
 
-
-- [The Devil Wears a White Chaniya: The Increasing Commercialisation of Navratri in Ahmedabad](https://substack.com/home/post/p-174169102)
-- [Arundhati Roy: The Art and the Artist. A Review of 'Mother Mary Comes to Me'](https://substack.com/home/post/p-190090331)
-- [To ‘p’ or not to ‘p’: In (futile) pursuit of statistical significance](https://substack.com/home/post/p-201184759)
